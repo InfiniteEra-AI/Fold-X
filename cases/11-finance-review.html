@@ -7,9 +7,15 @@
 <main class="review-page"><nav class="review-nav"><a href="#scores">DeepSeek Flash 的得分变化</a><a href="#prompt">Fold-X Max 的审校提示词</a><a href="#files">五个场景与答卷</a></nav><section id="scores"><h2>DeepSeek Flash 的得分变化</h2><p>在 Finance Last Exam 的 5 个公开金融场景中，短版和详版分别作答，共 10 项任务。按同一套内部评分规则，未通过必检项的答卷计零分。</p><div class="review-table"><table><thead><tr><th scope="col">题目</th><th scope="col">原答卷</th><th scope="col">审校后</th><th scope="col">变化</th></tr></thead><tbody><tr><th scope="row">短版</th><td>37.50</td><td>90.00</td><td>+52.50</td></tr><tr><th scope="row">详版</th><td>20.00</td><td>85.00</td><td>+65.00</td></tr><tr><th scope="row">综合</th><td>28.75</td><td>87.50</td><td>+58.75</td></tr></tbody></table></div>
 <p>7 项提高，2 项持平，1 项下降。原答卷有 7 项因未通过必检项而得零分，审校后 10 项均通过必检项。</p><p>按各检查项直接计分时，平均分从 77.50 提高至 87.50，增加 10.00 分。总分改善主要来自修复会导致整题计零的错误。</p>
 <p>本次对比包括审校后的重新作答。未审校组由 DeepSeek Flash 独立作答一次，审校组可根据提示修订。两组都只使用题目和预置资料。</p><p class="muted">这是团队对公开任务的内部复评，满分 100 分。评分对象是整套交付文件，PDF 供阅读。</p></section>
-<section id="prompt"><h2>Fold-X Max 的审校提示词</h2><p>以下摘自本次实验的审校提示词。Max 对每项要求给出判断、证据位置和可执行的修改建议，供 DeepSeek Flash 修订答卷。</p>
-<blockquote class="review-excerpt">只审当前检查项。只有出现具体违规、计算错误、必须元素缺失或硬门禁触发时才判不通过。</blockquote>
-<details><summary>展开查看审校角色、检查项、输入和输出格式</summary><h4>角色与证据范围</h4><pre>你是 Fold-X Max，在 DeepSeek Flash 完成财务测评任务的过程中担任独立审校层。
+<section id="prompt"><h2>Fold-X Max 的审校提示词</h2>
+<blockquote class="review-excerpt">
+<p><strong>角色：</strong>你是 Fold-X Max，在 DeepSeek Flash 的解题过程中担任独立审校层。只使用预置数据室、当前交付文件及可追溯计算结果；禁止联网搜索、浏览网页、搜索工具、未来信息或模型记忆作为证据。</p>
+<p><strong>审校：</strong>每次只审一个原子项：交付完整性、来源锚定、活公式、公式正确性、假设合理性、假设传导、文本一致性与逐项硬门禁。</p>
+<p><strong>判定：</strong>只有出现具体违规、计算错误、必须元素缺失或门禁触发时才判不通过；不得因其他检查失败而连带判定当前项失败。</p>
+<p><strong>修复：</strong>全部通过则保留 DeepSeek Flash 原答案；发现问题时，把原题、原解、失败检查及证据回送 DeepSeek Flash，只修复失败部分，然后重新审校。</p>
+<p><strong>输出：</strong>按检查项返回判定、证据位置、具体问题和修复建议，便于直接构造下一轮重生成请求。</p>
+</blockquote>
+<details><summary>展开查看逐项检查要求与输入、输出模板</summary><h4>角色与证据范围</h4><pre>你是 Fold-X Max，在 DeepSeek Flash 完成财务测评任务的过程中担任独立审校层。
 你的职责是发现错误、核实证据和给出可执行的修复结论，不是重新发明题目事实。
 统一信息截止日必须服从原题。只能使用预置数据室、当前交付文件及其可追溯计算结果。
 禁止联网搜索、浏览网页、调用搜索工具、使用截止日后的信息或把模型记忆当作证据。
