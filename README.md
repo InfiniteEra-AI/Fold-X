@@ -168,7 +168,7 @@ Fold-X Max 只负责审校，逐项核对数据、公式和结论，指出证据
 >
 > 发现失败项时：把原题、DeepSeek Flash 原答案、具体失败检查及证据回送 DeepSeek Flash，要求只修复有问题的数据和计算链，同时保留已通过且合理的部分。
 
-[查看审校提示词与修订示例](https://skywalkerhm.github.io/Fold-X/cases/11-finance-review.html#prompt)
+[查看审校提示词](https://skywalkerhm.github.io/Fold-X/cases/11-finance-review.html#prompt)
 
 在 Finance Last Exam 的 5 个公开金融场景中，短版和详版分别作答，共 10 项任务。按同一套内部评分规则，未通过必检项的答卷计零分。 **10 项任务平均分从 28.75 提高到 87.50，提升 58.75 分。**
 

@@ -167,7 +167,7 @@ Fold-X Max served only as a reviewer. It checked figures, formulas and conclusio
 >
 > If a check fails, send the original prompt, DeepSeek Flash’s answer, the failed check and its evidence back to DeepSeek Flash. Ask it to correct only the affected data and calculations, preserving the parts that passed review and remain valid.
 
-[Read the review prompt and revision example](https://skywalkerhm.github.io/Fold-X/en/cases/11-finance-review.html#prompt)
+[Read the review prompt](https://skywalkerhm.github.io/Fold-X/en/cases/11-finance-review.html#prompt)
 
 The five public Finance Last Exam scenarios each have a brief and a detailed prompt. We scored all ten tasks independently under the same internal rules. Failing a mandatory check gave that submission a zero. **The mean score across ten tasks rose from 28.75 to 87.50, a gain of 58.75 points.**
 
