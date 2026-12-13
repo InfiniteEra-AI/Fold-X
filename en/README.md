@@ -161,11 +161,17 @@ Estimate depth from a kitchen photo, or turn a short video taken around a stack 
 
 ### 11 · Reviewing LLM outputs — Fold-X Max + DeepSeek Flash
 
-DeepSeek Flash wrote the first drafts, made all revisions and produced the final submissions. Fold-X Max served only as a reviewer, flagging problems and supplying prompts for revision.
+Fold-X Max served only as a reviewer. It checked figures, formulas and conclusions, cited evidence and supplied revision prompts. DeepSeek Flash wrote the drafts, made the revisions and generated all final submissions.
+
+> **Review prompt excerpt · translated from Chinese**
+>
+> If a check fails, send the original prompt, DeepSeek Flash’s answer, the failed check and its evidence back to DeepSeek Flash. Ask it to correct only the affected data and calculations, preserving the parts that passed review and remain valid.
+
+[Read the review prompt and revision example](https://skywalkerhm.github.io/Fold-X/en/cases/11-finance-review.html#prompt)
 
 The five public Finance Last Exam scenarios each have a brief and a detailed prompt. We scored all ten tasks independently under the same internal rules. Failing a mandatory check gave that submission a zero. **The mean score across ten tasks rose from 28.75 to 87.50, a gain of 58.75 points.**
 
-| Prompt | First draft | After review | Change |
+| Prompt | DeepSeek first draft | After Max review | Change |
 |---|---:|---:|---:|
 | Brief | 37.50 | 90.00 | +52.50 |
 | Detailed | 20.00 | 85.00 | +65.00 |
