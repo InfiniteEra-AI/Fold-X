@@ -173,9 +173,44 @@ The five public Finance Last Exam scenarios each have a brief and a detailed pro
 
 Seven scores rose, two held steady and one fell. Seven initial submissions scored zero after mandatory checks. All ten final submissions passed those checks. The Fold-X team scored the complete deliverables on a 100-point scale. The PDFs are reading copies.
 
-[Brief submissions · 117 pages · PDF](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/fold-x-max-deepseek-flash-short.pdf) · [Detailed submissions · 118 pages · PDF](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/fold-x-max-deepseek-flash-long.pdf)
+Each PDF answers one version of one scenario. Brief and detailed refer to the original prompts. Each Moutai submission covers both stages of its own prompt.
 
-[Explore the five tasks, source files and answers](cases/11-finance-review.md) · [Finance Last Exam](https://financelastexam.ai/)
+**Fund redemption and portfolio sales**
+
+| Version | Prompt and files | Submission |
+|---|---|---|
+| Brief | [Prompt](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/cn-redemption-shock-short/instruction.md) · [Source files](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/cn-redemption-shock-short/environment/workspace) | [Brief answer PDF · 3 pp.](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/redemption-short.pdf) |
+| Detailed | [Prompt](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/cn-redemption-shock-long/instruction.md) · [Source files](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/cn-redemption-shock-long/environment/workspace) | [Detailed answer PDF · 3 pp.](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/redemption-long.pdf) |
+
+**Meta pre-earnings analysis**
+
+| Version | Prompt and files | Submission |
+|---|---|---|
+| Brief | [Prompt](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/us-megacap-earnings-short/instruction.md) · [Source files](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/us-megacap-earnings-short/environment/workspace) | [Brief answer PDF · 9 pp.](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/meta-short.pdf) |
+| Detailed | [Prompt](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/us-megacap-earnings-long/instruction.md) · [Source files](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/us-megacap-earnings-long/environment/workspace) | [Detailed answer PDF · 7 pp.](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/meta-long.pdf) |
+
+**Samsonite consumer survey in China**
+
+| Version | Prompt and files | Submission |
+|---|---|---|
+| Brief | [Prompt](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/samsonite-china-survey-short/instruction.md) · [Source files](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/samsonite-china-survey-short/environment/workspace) | [Brief answer PDF · 22 pp.](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/samsonite-short.pdf) |
+| Detailed | [Prompt](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/samsonite-china-survey-long/instruction.md) · [Source files](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/samsonite-china-survey-long/environment/workspace) | [Detailed answer PDF · 19 pp.](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/samsonite-long.pdf) |
+
+**Kweichow Moutai financial model and valuation**
+
+| Version | Prompt and files | Submission |
+|---|---|---|
+| Brief | [Prompt 1](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/maotai-valuation-short/steps/q1/instruction.md) · [Prompt 2](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/maotai-valuation-short/steps/q2/instruction.md) · [Source files](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/maotai-valuation-short/environment/%E8%8C%85%E5%8F%B0_%E4%BB%BB%E5%8A%A1%E7%8E%AF%E5%A2%83) | [Brief answer PDF · 39 pp.](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/maotai-short.pdf) |
+| Detailed | [Prompt 1](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/maotai-valuation-long/steps/q1/instruction.md) · [Prompt 2](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/maotai-valuation-long/steps/q2/instruction.md) · [Source files](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/maotai-valuation-long/environment/%E8%8C%85%E5%8F%B0_%E4%BB%BB%E5%8A%A1%E7%8E%AF%E5%A2%83) | [Detailed answer PDF · 39 pp.](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/maotai-long.pdf) |
+
+**Canadian commercial auto reserving and pricing**
+
+| Version | Prompt and files | Submission |
+|---|---|---|
+| Brief | [Prompt](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/canada-commercial-auto-actuarial-short/instruction.md) · [Source files](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/canada-commercial-auto-actuarial-short/environment/input) | [Brief answer PDF · 43 pp.](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/canada-short.pdf) |
+| Detailed | [Prompt](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/canada-commercial-auto-actuarial-long/instruction.md) · [Source files](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/canada-commercial-auto-actuarial-long/environment/input) | [Detailed answer PDF · 49 pp.](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/canada-long.pdf) |
+
+[See individual scores and review notes](cases/11-finance-review.md) · [Finance Last Exam](https://financelastexam.ai/)
 
 ## Using the API
 

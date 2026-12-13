@@ -139,7 +139,12 @@ tr.pro-insert .pro-reference{margin:0 10px 0 22px}@media(max-width:700px){tr.pro
   border-top: 1px solid #dce3da;
   font-variant-numeric: tabular-nums;
 }
+#finance-review .review-task { padding: 0; }
+#finance-review .review-row { grid-template-columns: 1fr 2fr 2fr; }
+.review-row > a { font-weight: 600; }
 @media (max-width: 730px) {
+  #finance-review .review-row { grid-template-columns: auto 1fr; }
+  #finance-review .review-row > div { grid-column: 2; }
   .review-stats { grid-template-columns: 1fr; gap: 6px; }
   .review-stats div { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 12px; }
   .review-table :is(th, td) { padding: 10px 4px; font-size: 14px; }

@@ -174,9 +174,44 @@ DeepSeek Flash 独立生成初稿和最终答卷。Fold-X Max 只负责审校，
 
 7 项提高，2 项持平，1 项下降。原答卷有 7 项因未通过必检项而得零分，审校后 10 项均通过必检项。这是团队对公开任务的内部复评，满分 100 分。评分对象是整套交付文件，PDF 供阅读。
 
-[短版答卷合集 · 117 页 · PDF](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/fold-x-max-deepseek-flash-short.pdf) · [详版答卷合集 · 118 页 · PDF](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/fold-x-max-deepseek-flash-long.pdf)
+每个场景分别按短版和详版原题作答。每份 PDF 只含该场景、该版本的答卷。茅台估值的两轮任务按同一版本合在一份答卷中。
 
-[查看五个场景的原题、素材与答卷](cases/11-finance-review.md) · [Finance Last Exam](https://financelastexam.ai/)
+**基金赎回冲击与减仓方案**
+
+| 版本 | 原题与素材 | 对应答卷 |
+|---|---|---|
+| 短版 | [原题](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/cn-redemption-shock-short/instruction.md) · [素材](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/cn-redemption-shock-short/environment/workspace) | [短版答卷 PDF · 3 页](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/redemption-short.pdf) |
+| 详版 | [原题](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/cn-redemption-shock-long/instruction.md) · [素材](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/cn-redemption-shock-long/environment/workspace) | [详版答卷 PDF · 3 页](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/redemption-long.pdf) |
+
+**Meta 财报前瞻与预期差**
+
+| 版本 | 原题与素材 | 对应答卷 |
+|---|---|---|
+| 短版 | [原题](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/us-megacap-earnings-short/instruction.md) · [素材](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/us-megacap-earnings-short/environment/workspace) | [短版答卷 PDF · 9 页](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/meta-short.pdf) |
+| 详版 | [原题](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/us-megacap-earnings-long/instruction.md) · [素材](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/us-megacap-earnings-long/environment/workspace) | [详版答卷 PDF · 7 页](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/meta-long.pdf) |
+
+**新秀丽中国消费者调研**
+
+| 版本 | 原题与素材 | 对应答卷 |
+|---|---|---|
+| 短版 | [原题](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/samsonite-china-survey-short/instruction.md) · [素材](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/samsonite-china-survey-short/environment/workspace) | [短版答卷 PDF · 22 页](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/samsonite-short.pdf) |
+| 详版 | [原题](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/samsonite-china-survey-long/instruction.md) · [素材](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/samsonite-china-survey-long/environment/workspace) | [详版答卷 PDF · 19 页](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/samsonite-long.pdf) |
+
+**贵州茅台三表预测与估值**
+
+| 版本 | 原题与素材 | 对应答卷 |
+|---|---|---|
+| 短版 | [原题 1](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/maotai-valuation-short/steps/q1/instruction.md) · [原题 2](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/maotai-valuation-short/steps/q2/instruction.md) · [素材](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/maotai-valuation-short/environment/%E8%8C%85%E5%8F%B0_%E4%BB%BB%E5%8A%A1%E7%8E%AF%E5%A2%83) | [短版答卷 PDF · 39 页](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/maotai-short.pdf) |
+| 详版 | [原题 1](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/maotai-valuation-long/steps/q1/instruction.md) · [原题 2](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/maotai-valuation-long/steps/q2/instruction.md) · [素材](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/maotai-valuation-long/environment/%E8%8C%85%E5%8F%B0_%E4%BB%BB%E5%8A%A1%E7%8E%AF%E5%A2%83) | [详版答卷 PDF · 39 页](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/maotai-long.pdf) |
+
+**加拿大商业车险准备金与费率**
+
+| 版本 | 原题与素材 | 对应答卷 |
+|---|---|---|
+| 短版 | [原题](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/canada-commercial-auto-actuarial-short/instruction.md) · [素材](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/canada-commercial-auto-actuarial-short/environment/input) | [短版答卷 PDF · 43 页](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/canada-short.pdf) |
+| 详版 | [原题](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/canada-commercial-auto-actuarial-long/instruction.md) · [素材](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/canada-commercial-auto-actuarial-long/environment/input) | [详版答卷 PDF · 49 页](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/canada-long.pdf) |
+
+[查看逐题得分和审校说明](cases/11-finance-review.md) · [Finance Last Exam](https://financelastexam.ai/)
 
 ## 如何接入 API
 
