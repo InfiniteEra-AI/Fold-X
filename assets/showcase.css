@@ -108,3 +108,42 @@ tr.pro-insert .pro-reference{margin:0 10px 0 22px}@media(max-width:700px){tr.pro
   .version-scores .foldx-model th { padding-left: 10px; }
   .version-scores :is(td, th) { padding-inline: 5px; }
 }
+
+/* Financial review case */
+@media (min-width: 701px) {
+  .overview-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.review-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 22px 0;
+  font-variant-numeric: tabular-nums;
+}
+.review-stats div { padding: 16px; background: #edf5ef; border-radius: 12px; }
+.review-stats div:last-child { background: #103833; color: #cbf7df; }
+.review-stats strong { display: block; font-size: clamp(24px, 3vw, 38px); line-height: 1.4; }
+.review-page { max-width: 1000px; }
+.review-table { background: white; border-radius: 12px; }
+.review-table table { font-variant-numeric: tabular-nums; }
+.review-table tr > :not(:first-child) { text-align: right; }
+.review-table tbody tr:last-child { background: #dff2e7; color: #07533e; font-weight: 700; }
+.review-task { margin: 22px 0; background: white; border-radius: 14px; padding: 22px; }
+.review-task h3, .review-task p { margin: 0 0 8px; }
+.review-row {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr 2fr 1.6fr;
+  gap: 8px;
+  align-items: center;
+  padding: 14px 0;
+  border-top: 1px solid #dce3da;
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 730px) {
+  .review-stats { grid-template-columns: 1fr; gap: 6px; }
+  .review-stats div { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 12px; }
+  .review-table :is(th, td) { padding: 10px 4px; font-size: 14px; }
+  .review-task { padding: 15px; }
+  .review-row { grid-template-columns: 1fr auto; }
+  .review-row div, .review-row a:last-child { grid-column: 1 / -1; }
+}

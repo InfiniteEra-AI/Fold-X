@@ -11,6 +11,7 @@ Fold-X supports natural language video search, image retrieval, and visual inspe
 - **[Choose and coordinate actions](https://skywalkerhm.github.io/Fold-X/en/#01-go)** · 01–04　From choosing a move in Go to coordinating signals across 62 intersections.
 - **[Find and interpret visual details](https://skywalkerhm.github.io/Fold-X/en/#05-visual)** · 05–08　Use words or a reference image to find a scene, examine an artwork, or inspect bedding.
 - **[Generate video and reconstruct space](https://skywalkerhm.github.io/Fold-X/en/#video-generation)** · 09–10　Explore continuity across shots, estimate depth in a photo, and rotate a reconstructed 3D object.
+- **[Reviewing LLM outputs](https://skywalkerhm.github.io/Fold-X/en/#finance-review)** · 11　Review financial reports and prompt the original model to correct data and formulas.
 
 [Open the interactive showcase](https://skywalkerhm.github.io/Fold-X/en/) · [API guide](docs/api.md)
 
@@ -63,7 +64,7 @@ The first three columns cover JevBench (48, 72 and 111 questions). The final two
 
 [Fold-X Developer Portal · Dec 12, 2026](https://www.krinobot.com/#model-benchmark) · [Benchmark appendix](appendices/benchmarks.md)
 
-## Explore the ten cases
+## Explore the eleven cases
 
 ### 01 · Strategic judgment — Go
 
@@ -158,6 +159,24 @@ Estimate depth from a kitchen photo, or turn a short video taken around a stack 
 
 [Case details](cases/10-depth-workbench.md) · [Open the depth workbench](https://121.41.214.107:8880/)
 
+### 11 · Reviewing LLM outputs — Fold-X Max + DeepSeek Flash
+
+DeepSeek Flash wrote the first drafts, made all revisions and produced the final submissions. Fold-X Max served only as a reviewer, flagging problems and supplying prompts for revision.
+
+The five public Finance Last Exam scenarios each have a brief and a detailed prompt. We scored all ten tasks independently under the same internal rules. Failing a mandatory check gave that submission a zero. **The mean score across ten tasks rose from 28.75 to 87.50, a gain of 58.75 points.**
+
+| Prompt | First draft | After review | Change |
+|---|---:|---:|---:|
+| Brief | 37.50 | 90.00 | +52.50 |
+| Detailed | 20.00 | 85.00 | +65.00 |
+| Overall | 28.75 | 87.50 | +58.75 |
+
+Seven scores rose, two held steady and one fell. Seven initial submissions scored zero after mandatory checks. All ten final submissions passed those checks. The Fold-X team scored the complete deliverables on a 100-point scale. The PDFs are reading copies.
+
+[Brief submissions · 117 pages · PDF](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/fold-x-max-deepseek-flash-short.pdf) · [Detailed submissions · 118 pages · PDF](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/fold-x-max-deepseek-flash-long.pdf)
+
+[Explore the five tasks, source files and answers](cases/11-finance-review.md) · [Finance Last Exam](https://financelastexam.ai/)
+
 ## Using the API
 
 Text tasks include classification, evidence checks, and scoring, including tasks that rely on context and specialist terminology in Chinese.
@@ -170,7 +189,7 @@ Flash-1.3 accepts text and images. Send a task and its options, then use the ret
 
 ## Research behind the work
 
-Three public preprints document the team's research on inference quality, efficiency evaluation, and mathematical task performance. They provide research context, rather than certification of the current Fold-X API or the ten demos.
+Three public preprints document the team's research on inference quality, efficiency evaluation, and mathematical task performance. They provide research context, rather than certification of the current Fold-X API or the eleven demos.
 
 - **[Virtual MoE — inference quality and reliability](https://arxiv.org/abs/2504.03739)**: studies inference quality and hallucination mitigation in a small-model setting. Its reported findings are specific to the evaluated model and tasks.
 - **[SemanticFold — evaluating efficiency and capability together](https://arxiv.org/abs/2610.10304)**: examines whether different capability measures are preserved under compression. The measures can move in different directions; a gain in one does not establish a gain in all.

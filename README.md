@@ -11,6 +11,7 @@ Fold-X 支持自然语言视频搜索、以图搜图和视觉质检。用一句�
 - **[选择与协调行动](https://skywalkerhm.github.io/Fold-X/#01-go)** · 01–04　从判断下一手棋，到根据实时车流协调 62 个仿真路口。
 - **[检索与解读画面](https://skywalkerhm.github.io/Fold-X/#05-visual)** · 05–08　用文字或参考图寻找画面，再到解读艺术细节、检查床品上的细小异物。
 - **[生成影像与重建空间](https://skywalkerhm.github.io/Fold-X/#video-generation)** · 09–10　观察生成视频的跨镜头衔接，判断照片中的远近，旋转查看重建的三维物体。
+- **[大模型答卷审校](https://skywalkerhm.github.io/Fold-X/#finance-review)** · 11　审校大模型生成的金融报告，提示原模型修正数据和公式。
 
 [查看完整案例展示](https://skywalkerhm.github.io/Fold-X/) · [API 接入说明](docs/api.md)
 
@@ -63,7 +64,7 @@ Fold-X 支持自然语言视频搜索、以图搜图和视觉质检。用一句�
 
 [Fold-X 开发者门户 · 2026 年 12 月 12 日](https://www.krinobot.com/#model-benchmark) · [基准测试附件](appendices/benchmarks.md)
 
-## 十个案例中的 Fold-X
+## 十一个案例中的 Fold-X
 
 ### 01 · 策略判断｜围棋对弈
 
@@ -159,6 +160,24 @@ Fold-X 根据仿真中不断更新的车流，参与 62 个路口的信号决策
 
 [案例详情](cases/10-depth-workbench.md) · [打开深度工作台，试用内置示例](https://121.41.214.107:8880/)
 
+### 11 · 大模型答卷审校｜Fold-X Max + DeepSeek Flash
+
+DeepSeek Flash 独立生成初稿和最终答卷。Fold-X Max 只负责审校，指出问题并提供修改提示词，所有修订都由 DeepSeek Flash 完成。
+
+在 Finance Last Exam 的 5 个公开金融场景中，短版和详版分别作答，共 10 项任务。按同一套内部评分规则，未通过必检项的答卷计零分。 **10 项任务平均分从 28.75 提高到 87.50，提升 58.75 分。**
+
+| 题目 | 原答卷 | 审校后 | 变化 |
+|---|---:|---:|---:|
+| 短版 | 37.50 | 90.00 | +52.50 |
+| 详版 | 20.00 | 85.00 | +65.00 |
+| 综合 | 28.75 | 87.50 | +58.75 |
+
+7 项提高，2 项持平，1 项下降。原答卷有 7 项因未通过必检项而得零分，审校后 10 项均通过必检项。这是团队对公开任务的内部复评，满分 100 分。评分对象是整套交付文件，PDF 供阅读。
+
+[短版答卷合集 · 117 页 · PDF](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/fold-x-max-deepseek-flash-short.pdf) · [详版答卷合集 · 118 页 · PDF](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/fold-x-max-deepseek-flash-long.pdf)
+
+[查看五个场景的原题、素材与答卷](cases/11-finance-review.md) · [Finance Last Exam](https://financelastexam.ai/)
+
 ## 如何接入 API
 
 文字任务可用于分类、证据核验和评分，包括需要结合中文语境、指代与行业用语的判断。
@@ -171,7 +190,7 @@ Flash-1.3 提供文字与图像接口。应用提交任务与可选项，收到�
 
 ## 支撑能力探索的公开研究
 
-三篇公开预印本，记录团队在推理质量、效率评估与数学任务表现方面的研究积累。它们提供研究依据与探索背景，不作为当前 Fold-X API 或十个演示的直接性能认证。
+三篇公开预印本，记录团队在推理质量、效率评估与数学任务表现方面的研究积累。它们提供研究依据与探索背景，不作为当前 Fold-X API 或十一个演示的直接性能认证。
 
 - **[Virtual MoE：推理质量与可靠性](https://arxiv.org/abs/2504.03739)**：研究小模型场景中的推理质量与幻觉缓解；结论限于论文所测模型和任务。
 - **[SemanticFold：同时考察效率与能力](https://arxiv.org/abs/2610.10304)**：考察压缩条件下不同能力指标是否得到保留。不同指标可能朝不同方向变化，单项改善不能代表所有能力同时提升。
