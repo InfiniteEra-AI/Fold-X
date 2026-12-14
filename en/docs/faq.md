@@ -10,9 +10,9 @@ A real-time multimodal analysis model trained at low cost for judgments, choices
 
 Classification, condition checks, candidate selection, scoring, or image-condition screening. Start with a task that has clear inputs, outputs, and acceptance criteria, and test representative samples.
 
-## Can I run the eleven demos directly through the API?
+## Can I run the twelve demos directly through the API?
 
-The API supplies decisions. Video search, games, robotics, and traffic applications also need frame extraction, environment connections, action execution, or other integration. A demo is not a promise that the complete application is a standard service.
+The API can evaluate conditions and locate objects. Financial review requires the original model to revise its work. Room inspection requires hotel-specific criteria and a marked inspection area. Video search, games, robotics and traffic control require additional integration.
 
 ## What supports the Chinese-language capability?
 

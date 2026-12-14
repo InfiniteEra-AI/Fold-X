@@ -168,3 +168,53 @@ tr.pro-insert .pro-reference{margin:0 10px 0 22px}@media(max-width:700px){tr.pro
   white-space: pre-wrap;
   overflow-wrap: anywhere;
 }
+
+/* Case 02 · Hotel room inspection */
+.room-feature,.room-content,.room-pair,.inspection-links {display:grid;gap:24px;align-items:start;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}
+.room-feature {align-items:center;margin:24px 0}
+.room-content {margin-block:18px}
+.room-prompts {grid-area:1 / 2}
+.room-photos {grid-area:1 / 1}
+.room-pair {grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.room-pair figcaption {font-size:14px;font-weight:650;color:#22473d}
+.room-photo {display:grid;place-items:center;background:#f2f4f0;border-radius:12px;overflow:hidden}
+.room-photo span {position:relative;display:block;width:100%}
+.room-photo img {width:100%;height:auto;display:block}
+.room-photo i {position:absolute;box-shadow:0 0 0 2px #12372a;border:2px solid #67ffad;border-radius:3px}
+.room-feature h3,.room-prompts h3 {margin:0;font-size:19px}
+.room-questions {padding-left:24px}
+.room-questions li {margin-bottom:8px}
+.room-result {margin:14px 0;background:#e7f4ec;padding:16px 18px;border-radius:12px;color:#123e33}
+.room-result strong {display:block;font-size:20px}
+.room-result span {font-size:14px;font-variant-numeric:tabular-nums}
+.room-result p {margin:4px 0 0}
+.room-set h2 {margin:8px 0}
+.room-select:not([hidden]) {display:flex;flex-wrap:wrap;gap:8px}
+.room-select button {cursor:pointer;padding:9px 14px;min-height:44px;border:1px solid #95b3a8;background:white;border-radius:10px;color:#14583f;font:inherit;font-size:15px}
+.room-select button[aria-pressed=true] {color:white;background:#104739;border-color:#104739}
+.room-check {display:inline-flex;align-items:center;gap:6px;margin-top:14px;cursor:pointer;font-size:15px}
+.room-check input {width:18px;height:18px;accent-color:#146746}
+.room-set:has(input:not(:checked)) .room-photo i {display:none}
+.inspection-links {grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.inspection-links a {display:grid;padding:14px;background:#edf5ef;border-radius:10px;align-self:stretch;text-decoration:none}
+.inspection-links a:hover b {text-decoration:underline}
+.inspection-links span {font-size:14px;color:#37574f}
+@media(max-width:900px){
+ .room-feature,.room-content{display:flex;flex-direction:column;align-items:stretch;gap:14px}
+ .room-content .room-prompts{order:2}
+ .inspection-links {grid-template-columns:repeat(2,minmax(0,1fr))}
+ .room-pair {gap:8px}
+ .room-select button {padding:7px 10px;font-size:14px}
+ .room-pair figcaption {font-size:13px}
+ .room-photo i {border-width:1.5px;box-shadow:0 0 0 1px #12372a}
+ .inspection-links a {padding:10px;font-size:15px}
+}
+
+.bedding-frames {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.bedding-frames img {display:block;width:100%;border-radius:10px}
+.bedding-frames a {display:block;cursor:zoom-in}
+.bedding-frames figcaption {font-size:15px;color:#324c43}
+.bedding-frames figure:nth-child(3) {grid-column:1/-1}
+#hotel-inspection .bedding {border-top:1px solid #dce3da;margin:24px 0;padding-top:4px}
+.legacy-jump {display:block;height:0;scroll-margin-top:36px}
+@media (max-width:760px) {.bedding-frames {grid-template-columns:minmax(0,1fr);gap:8px}}
