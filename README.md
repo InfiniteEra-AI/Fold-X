@@ -8,12 +8,12 @@ Fold-X 可以审校大模型生成的金融答卷，也能对照酒店样片，�
 
 **Flash 能力进展 · 12 月 1 日**　给 Flash 一张图，它可以逐项判断多个条件，也可以按文字描述定位目标。找到多个匹配目标时可分别标框，未找到时可返回空结果。
 
-- **[金融审校](https://skywalkerhm.github.io/Fold-X/#finance-review) · [酒店查房](https://skywalkerhm.github.io/Fold-X/#hotel-inspection)** · 01–02　从答卷中找到需要修正的计算，从客房照片中找出需要归位或补齐的物品。
-- **[画面检索与视觉质检](https://skywalkerhm.github.io/Fold-X/#03-visual)** · 03–06　按文字或样图查找目标，解读细节，检查床品上的细小异物。
-- **[选择与协调行动](https://skywalkerhm.github.io/Fold-X/#07-go)** · 07–10　从判断下一手棋，到根据实时车流协调 62 个仿真路口。
-- **[生成影像与重建空间](https://skywalkerhm.github.io/Fold-X/#video-generation)** · 11–12　观察跨镜头的一致性，判断照片中的远近，查看重建的三维物体。
+- **[金融审校](https://infiniteera-ai.github.io/Fold-X/#finance-review) · [酒店查房](https://infiniteera-ai.github.io/Fold-X/#hotel-inspection)** · 01–02　从答卷中找到需要修正的计算，从客房照片中找出需要归位或补齐的物品。
+- **[画面检索与视觉质检](https://infiniteera-ai.github.io/Fold-X/#03-visual)** · 03–06　按文字或样图查找目标，解读细节，检查床品上的细小异物。
+- **[选择与协调行动](https://infiniteera-ai.github.io/Fold-X/#07-go)** · 07–10　从判断下一手棋，到根据实时车流协调 62 个仿真路口。
+- **[生成影像与重建空间](https://infiniteera-ai.github.io/Fold-X/#video-generation)** · 11–12　观察跨镜头的一致性，判断照片中的远近，查看重建的三维物体。
 
-[查看完整案例展示](https://skywalkerhm.github.io/Fold-X/) · [API 接入说明](docs/api.md)
+[查看完整案例展示](https://infiniteera-ai.github.io/Fold-X/) · [API 接入说明](docs/api.md)
 
 ## Fold-X 与其他模型的六项评测对比
 
@@ -74,7 +74,7 @@ Fold-X Max 只负责审校，逐项核对数据、公式和结论，指出证据
 >
 > 发现失败项时：把原题、DeepSeek Flash 原答案、具体失败检查及证据回送 DeepSeek Flash，要求只修复有问题的数据和计算链，同时保留已通过且合理的部分。
 
-[查看审校提示词](https://skywalkerhm.github.io/Fold-X/cases/01-finance-review.html#prompt)
+[查看审校提示词](https://infiniteera-ai.github.io/Fold-X/cases/01-finance-review.html#prompt)
 
 在 Finance Last Exam 的 5 个公开金融场景中，短版和详版分别作答，共 10 项任务。按同一套内部评分规则，未通过必检项的答卷计零分。 **10 项任务平均分从 28.75 提高到 87.50，提升 58.75 分。**
 
@@ -92,36 +92,36 @@ Fold-X Max 只负责审校，逐项核对数据、公式和结论，指出证据
 
 | 版本 | 原题与素材 | 对应答卷 |
 |---|---|---|
-| 短版 | [原题](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/cn-redemption-shock-short/instruction.md) · [素材](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/cn-redemption-shock-short/environment/workspace) | [短版答卷 PDF · 3 页](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/redemption-short.pdf) |
-| 详版 | [原题](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/cn-redemption-shock-long/instruction.md) · [素材](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/cn-redemption-shock-long/environment/workspace) | [详版答卷 PDF · 3 页](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/redemption-long.pdf) |
+| 短版 | [原题](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/cn-redemption-shock-short/instruction.md) · [素材](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/cn-redemption-shock-short/environment/workspace) | [短版答卷 PDF · 3 页](https://infiniteera-ai.github.io/Fold-X/assets/cases/finance-review/redemption-short.pdf) |
+| 详版 | [原题](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/cn-redemption-shock-long/instruction.md) · [素材](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/cn-redemption-shock-long/environment/workspace) | [详版答卷 PDF · 3 页](https://infiniteera-ai.github.io/Fold-X/assets/cases/finance-review/redemption-long.pdf) |
 
 **Meta 财报前瞻与预期差**
 
 | 版本 | 原题与素材 | 对应答卷 |
 |---|---|---|
-| 短版 | [原题](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/us-megacap-earnings-short/instruction.md) · [素材](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/us-megacap-earnings-short/environment/workspace) | [短版答卷 PDF · 9 页](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/meta-short.pdf) |
-| 详版 | [原题](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/us-megacap-earnings-long/instruction.md) · [素材](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/us-megacap-earnings-long/environment/workspace) | [详版答卷 PDF · 7 页](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/meta-long.pdf) |
+| 短版 | [原题](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/us-megacap-earnings-short/instruction.md) · [素材](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/us-megacap-earnings-short/environment/workspace) | [短版答卷 PDF · 9 页](https://infiniteera-ai.github.io/Fold-X/assets/cases/finance-review/meta-short.pdf) |
+| 详版 | [原题](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/us-megacap-earnings-long/instruction.md) · [素材](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/us-megacap-earnings-long/environment/workspace) | [详版答卷 PDF · 7 页](https://infiniteera-ai.github.io/Fold-X/assets/cases/finance-review/meta-long.pdf) |
 
 **新秀丽中国消费者调研**
 
 | 版本 | 原题与素材 | 对应答卷 |
 |---|---|---|
-| 短版 | [原题](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/samsonite-china-survey-short/instruction.md) · [素材](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/samsonite-china-survey-short/environment/workspace) | [短版答卷 PDF · 22 页](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/samsonite-short.pdf) |
-| 详版 | [原题](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/samsonite-china-survey-long/instruction.md) · [素材](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/samsonite-china-survey-long/environment/workspace) | [详版答卷 PDF · 19 页](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/samsonite-long.pdf) |
+| 短版 | [原题](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/samsonite-china-survey-short/instruction.md) · [素材](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/samsonite-china-survey-short/environment/workspace) | [短版答卷 PDF · 22 页](https://infiniteera-ai.github.io/Fold-X/assets/cases/finance-review/samsonite-short.pdf) |
+| 详版 | [原题](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/samsonite-china-survey-long/instruction.md) · [素材](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/samsonite-china-survey-long/environment/workspace) | [详版答卷 PDF · 19 页](https://infiniteera-ai.github.io/Fold-X/assets/cases/finance-review/samsonite-long.pdf) |
 
 **贵州茅台三表预测与估值**
 
 | 版本 | 原题与素材 | 对应答卷 |
 |---|---|---|
-| 短版 | [原题 1](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/maotai-valuation-short/steps/q1/instruction.md) · [原题 2](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/maotai-valuation-short/steps/q2/instruction.md) · [素材](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/maotai-valuation-short/environment/%E8%8C%85%E5%8F%B0_%E4%BB%BB%E5%8A%A1%E7%8E%AF%E5%A2%83) | [短版答卷 PDF · 39 页](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/maotai-short.pdf) |
-| 详版 | [原题 1](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/maotai-valuation-long/steps/q1/instruction.md) · [原题 2](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/maotai-valuation-long/steps/q2/instruction.md) · [素材](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/maotai-valuation-long/environment/%E8%8C%85%E5%8F%B0_%E4%BB%BB%E5%8A%A1%E7%8E%AF%E5%A2%83) | [详版答卷 PDF · 39 页](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/maotai-long.pdf) |
+| 短版 | [原题 1](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/maotai-valuation-short/steps/q1/instruction.md) · [原题 2](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/maotai-valuation-short/steps/q2/instruction.md) · [素材](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/maotai-valuation-short/environment/%E8%8C%85%E5%8F%B0_%E4%BB%BB%E5%8A%A1%E7%8E%AF%E5%A2%83) | [短版答卷 PDF · 39 页](https://infiniteera-ai.github.io/Fold-X/assets/cases/finance-review/maotai-short.pdf) |
+| 详版 | [原题 1](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/maotai-valuation-long/steps/q1/instruction.md) · [原题 2](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/maotai-valuation-long/steps/q2/instruction.md) · [素材](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/maotai-valuation-long/environment/%E8%8C%85%E5%8F%B0_%E4%BB%BB%E5%8A%A1%E7%8E%AF%E5%A2%83) | [详版答卷 PDF · 39 页](https://infiniteera-ai.github.io/Fold-X/assets/cases/finance-review/maotai-long.pdf) |
 
 **加拿大商业车险准备金与费率**
 
 | 版本 | 原题与素材 | 对应答卷 |
 |---|---|---|
-| 短版 | [原题](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/canada-commercial-auto-actuarial-short/instruction.md) · [素材](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/canada-commercial-auto-actuarial-short/environment/input) | [短版答卷 PDF · 43 页](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/canada-short.pdf) |
-| 详版 | [原题](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/canada-commercial-auto-actuarial-long/instruction.md) · [素材](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/canada-commercial-auto-actuarial-long/environment/input) | [详版答卷 PDF · 49 页](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/canada-long.pdf) |
+| 短版 | [原题](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/canada-commercial-auto-actuarial-short/instruction.md) · [素材](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/canada-commercial-auto-actuarial-short/environment/input) | [短版答卷 PDF · 43 页](https://infiniteera-ai.github.io/Fold-X/assets/cases/finance-review/canada-short.pdf) |
+| 详版 | [原题](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/canada-commercial-auto-actuarial-long/instruction.md) · [素材](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/canada-commercial-auto-actuarial-long/environment/input) | [详版答卷 PDF · 49 页](https://infiniteera-ai.github.io/Fold-X/assets/cases/finance-review/canada-long.pdf) |
 
 [查看逐题得分和审校说明](cases/01-finance-review.md) · [Finance Last Exam](https://financelastexam.ai/)
 
@@ -150,7 +150,7 @@ Fold-X Max 只负责审校，逐项核对数据、公式和结论，指出证据
 
 [案例 06 · 精细视觉质检](cases/06-fine-detail.md) · 截图来自独立视频，单独展示。
 
-[查看客房照片、提示词与床品检查](https://skywalkerhm.github.io/Fold-X/cases/02-hotel-inspection.html) · [图文详情](cases/02-hotel-inspection.md)
+[查看客房照片、提示词与床品检查](https://infiniteera-ai.github.io/Fold-X/cases/02-hotel-inspection.html) · [图文详情](cases/02-hotel-inspection.md)
 
 **关联能力**　[03 · 自然语言画面检索](cases/03-visual.md) · [04 · 以图检索](cases/04-image-search.md) · [05 · 视觉细节解读](cases/05-art.md) · [06 · 精细视觉质检](cases/06-fine-detail.md)
 
@@ -160,7 +160,7 @@ Fold-X Max 只负责审校，逐项核对数据、公式和结论，指出证据
 
 [![画面监控与视频搜索](assets/cases/visual/monitor-results.jpg)](cases/03-visual.md)
 
-[观看视频与关键截图](cases/03-visual.md) · [打开播放器](https://skywalkerhm.github.io/Fold-X/cases/03-visual.html)
+[观看视频与关键截图](cases/03-visual.md) · [打开播放器](https://infiniteera-ai.github.io/Fold-X/cases/03-visual.html)
 
 [← 02 · 关联应用 · 酒店查房](cases/02-hotel-inspection.md)
 
@@ -170,7 +170,7 @@ Fold-X Max 只负责审校，逐项核对数据、公式和结论，指出证据
 
 [![参考图片检索](assets/cases/image-search/processing-speed.jpg)](assets/cases/image-search/fold-x-image-search.mp4)
 
-[观看视频与关键截图](cases/04-image-search.md) · [打开播放器](https://skywalkerhm.github.io/Fold-X/cases/04-image-search.html)
+[观看视频与关键截图](cases/04-image-search.md) · [打开播放器](https://infiniteera-ai.github.io/Fold-X/cases/04-image-search.html)
 
 [← 02 · 关联应用 · 酒店查房](cases/02-hotel-inspection.md)
 
@@ -180,7 +180,7 @@ Fold-X Max 只负责审校，逐项核对数据、公式和结论，指出证据
 
 [![艺术鉴赏与古董观察](assets/cases/art/interpretation.jpg)](cases/05-art.md)
 
-[观看视频与关键截图](cases/05-art.md) · [打开播放器](https://skywalkerhm.github.io/Fold-X/cases/05-art.html)
+[观看视频与关键截图](cases/05-art.md) · [打开播放器](https://infiniteera-ai.github.io/Fold-X/cases/05-art.html)
 
 [← 02 · 关联应用 · 酒店查房](cases/02-hotel-inspection.md)
 
@@ -192,7 +192,7 @@ Fold-X Max 只负责审校，逐项核对数据、公式和结论，指出证据
 
 [![精细视觉质检](assets/cases/fine-detail/candidates.jpg)](assets/cases/fine-detail/fold-x-fine-detail.mp4)
 
-[视频、关键截图与应用范围](cases/06-fine-detail.md) · [打开播放器](https://skywalkerhm.github.io/Fold-X/cases/06-fine-detail.html)
+[视频、关键截图与应用范围](cases/06-fine-detail.md) · [打开播放器](https://infiniteera-ai.github.io/Fold-X/cases/06-fine-detail.html)
 
 [← 02 · 关联应用 · 酒店查房](cases/02-hotel-inspection.md)
 
@@ -202,7 +202,7 @@ Fold-X Flash 执白，与 DeepSeek 执黑进行 19×19 围棋对弈。通过连�
 
 [![围棋对弈](assets/cases/go/result.jpg)](assets/cases/go/fold-x-go-5x.mp4)
 
-[观看视频与关键截图](cases/07-go.md) · [打开播放器](https://skywalkerhm.github.io/Fold-X/cases/07-go.html)
+[观看视频与关键截图](cases/07-go.md) · [打开播放器](https://infiniteera-ai.github.io/Fold-X/cases/07-go.html)
 
 ### 08 · 快速准确决策｜超级玛丽
 
@@ -210,7 +210,7 @@ Fold-X Flash 执白，与 DeepSeek 执黑进行 19×19 围棋对弈。通过连�
 
 [![超级玛丽](assets/cases/mario/jump.jpg)](assets/cases/mario/fold-x-mario-5x.mp4)
 
-[观看视频与关键截图](cases/08-mario.md) · [打开播放器](https://skywalkerhm.github.io/Fold-X/cases/08-mario.html)
+[观看视频与关键截图](cases/08-mario.md) · [打开播放器](https://infiniteera-ai.github.io/Fold-X/cases/08-mario.html)
 
 ### 09 · 变化环境中的连续决策｜机器人配送与跟随
 
@@ -221,13 +221,13 @@ Fold-X Flash 执白，与 DeepSeek 执黑进行 19×19 围棋对弈。通过连�
 
 [![机器人快递员](assets/cases/robot/returned.jpg)](assets/cases/robot/foldx_three_orders_return_dynamic_20261117_v3_5x.mp4)
 
-[观看视频与关键截图](cases/09-robot.md) · [打开播放器](https://skywalkerhm.github.io/Fold-X/cases/09-robot.html)
+[观看视频与关键截图](cases/09-robot.md) · [打开播放器](https://infiniteera-ai.github.io/Fold-X/cases/09-robot.html)
 
 **跟随目标，持续判断，完成投递**
 
 在 UE 城市仿真中，Fold-X 支持机器人识别并跟随指定领路对象，在目标暂时被遮挡时保持任务连续性，并根据现场情况选择继续、减速或等待观察，直至完成投递。
 
-[观看完整场景与结果 →](https://skywalkerhm.github.io/Fold-X/cases/09-robot.html#follow-delivery)
+[观看完整场景与结果 →](https://infiniteera-ai.github.io/Fold-X/cases/09-robot.html#follow-delivery)
 
 ### 10 · 多点协同决策｜交通信号调度
 
@@ -235,7 +235,7 @@ Fold-X 根据仿真中不断更新的车流，参与 62 个路口的信号决策
 
 [![交通信号调度](assets/cases/traffic/overview.jpg)](assets/cases/traffic/fold-x-traffic-62.mp4)
 
-[观看视频与关键截图](cases/10-traffic.md) · [打开播放器](https://skywalkerhm.github.io/Fold-X/cases/10-traffic.html)
+[观看视频与关键截图](cases/10-traffic.md) · [打开播放器](https://infiniteera-ai.github.io/Fold-X/cases/10-traffic.html)
 
 ### 11 · 视频生成与跨镜头一致性
 
@@ -243,7 +243,7 @@ Fold-X 根据仿真中不断更新的车流，参与 62 个路口的信号决策
 
 ![一键视频生成 ·《静默载荷》](assets/cases/video-generation/ship.png)
 
-[一键视频生成 ·《静默载荷》](cases/11-video-generation.md) · [观看视频](https://skywalkerhm.github.io/Fold-X/cases/11-video-generation.html)
+[一键视频生成 ·《静默载荷》](cases/11-video-generation.md) · [观看视频](https://infiniteera-ai.github.io/Fold-X/cases/11-video-generation.html)
 
 ### 12 · 深度估算与三维重建
 
@@ -252,7 +252,7 @@ Fold-X 根据仿真中不断更新的车流，参与 62 个路口的信号决策
 ![积木的三维重建表面，展示各部分的形状与相对大小。](assets/cases/depth-workbench/blocks-surface.jpg)
 
 
-[案例详情](cases/12-depth-workbench.md) · [查看在线案例](https://skywalkerhm.github.io/Fold-X/cases/12-depth-workbench.html)
+[案例详情](cases/12-depth-workbench.md) · [查看在线案例](https://infiniteera-ai.github.io/Fold-X/cases/12-depth-workbench.html)
 
 ## 如何接入 API
 

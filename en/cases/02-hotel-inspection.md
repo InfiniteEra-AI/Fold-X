@@ -1,6 +1,6 @@
 # Case 02 · Hotel room inspection — amenities, placement and bedding
 
-[All cases](../README.md) · [中文版](../../cases/02-hotel-inspection.md) · [View photos with detection boxes](https://skywalkerhm.github.io/Fold-X/en/cases/02-hotel-inspection.html)
+[All cases](../README.md) · [中文版](../../cases/02-hotel-inspection.md) · [View photos with detection boxes](https://infiniteera-ai.github.io/Fold-X/en/cases/02-hotel-inspection.html)
 
 **8 photos for amenity checks · 1 separate video for bedding inspection**
 

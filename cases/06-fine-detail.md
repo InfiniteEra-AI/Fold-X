@@ -14,7 +14,7 @@
 
 [![精细视觉质检](../assets/cases/fine-detail/candidates.jpg)](../assets/cases/fine-detail/fold-x-fine-detail.mp4)
 
-[观看演示 · 约 46 秒](https://skywalkerhm.github.io/Fold-X/cases/06-fine-detail.html)
+[观看演示 · 约 46 秒](https://infiniteera-ai.github.io/Fold-X/cases/06-fine-detail.html)
 
 ## 应用价值
 
@@ -48,6 +48,6 @@
 
 ![放大复核低对比度细节](../assets/cases/fine-detail/detail.jpg)
 
-[浏览全部能力](https://skywalkerhm.github.io/Fold-X/#cases)
+[浏览全部能力](https://infiniteera-ai.github.io/Fold-X/#cases)
 
 [关联应用 · 02 酒店查房](02-hotel-inspection.md)

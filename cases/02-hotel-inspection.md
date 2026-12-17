@@ -1,6 +1,6 @@
 # 案例 02 · 酒店查房｜物品清点、摆放与床品检查
 
-[返回案例目录](../README.md) · [English](../en/cases/02-hotel-inspection.md) · [查看照片与定位框](https://skywalkerhm.github.io/Fold-X/cases/02-hotel-inspection.html)
+[返回案例目录](../README.md) · [English](../en/cases/02-hotel-inspection.md) · [查看照片与定位框](https://infiniteera-ai.github.io/Fold-X/cases/02-hotel-inspection.html)
 
 **物品摆放 · 8 张现场照片　｜　床品发丝 · 1 段独立视频**
 

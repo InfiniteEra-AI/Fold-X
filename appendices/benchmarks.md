@@ -4,6 +4,6 @@
 
 - [DecisionBench · 文本决策](../benchmarks/decisionbench.md)
 - [ImageJevBench · 图像定位](../benchmarks/imagejevbench.md)
-- [VisNumBench · 视觉数值判断](https://skywalkerhm.github.io/Fold-X/appendices/visnumbench.html)
+- [VisNumBench · 视觉数值判断](https://infiniteera-ai.github.io/Fold-X/appendices/visnumbench.html)
 - [外部测评](../benchmarks/external-evaluation.md)
 - [任务对照与企业反馈](../benchmarks/product-results.md)

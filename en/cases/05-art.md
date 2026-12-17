@@ -56,6 +56,6 @@ These are early demonstrations of art appreciation, not a professional competenc
 
 The public antique video obscures connection details in a confirmation dialog. The sequence, duration, and displayed findings are unchanged.
 
-[Open case player](https://skywalkerhm.github.io/Fold-X/en/cases/05-art.html) · [Explore all cases](https://skywalkerhm.github.io/Fold-X/en/index.html#cases) · [GitHub overview](../README.md)
+[Open case player](https://infiniteera-ai.github.io/Fold-X/en/cases/05-art.html) · [Explore all cases](https://infiniteera-ai.github.io/Fold-X/en/index.html#cases) · [GitHub overview](../README.md)
 
 [Related application · 02 Hotel inspection](02-hotel-inspection.md)

@@ -8,7 +8,7 @@
 
 使用方反馈，系统可从长提示词一键生成连续视频，并改善人脸稳定性、环境衔接与色彩一致性。
 
-[Watch / 观看样片](https://skywalkerhm.github.io/Fold-X/cases/11-video-generation.html)
+[Watch / 观看样片](https://infiniteera-ai.github.io/Fold-X/cases/11-video-generation.html)
 
 可探索用于概念短片、分镜预演与创意样片制作，将展示范围从理解画面延伸到连续影像生成。
 

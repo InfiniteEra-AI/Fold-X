@@ -8,12 +8,12 @@ Fold-X can review a financial analysis written by another model or compare a hot
 
 **Flash capability update · December 1**　Flash can check several conditions in one image and locate objects described in words. It returns a box for each match and an empty result when it finds none.
 
-- **[Financial review](https://skywalkerhm.github.io/Fold-X/en/#finance-review) · [Hotel inspection](https://skywalkerhm.github.io/Fold-X/en/#hotel-inspection)** · 01–02　Find calculations that need correction and room amenities that need moving or replacing.
-- **[Visual search and inspection](https://skywalkerhm.github.io/Fold-X/en/#03-visual)** · 03–06　Find a scene by description or example, interpret details and spot hairs on bedding.
-- **[Decisions and coordination](https://skywalkerhm.github.io/Fold-X/en/#07-go)** · 07–10　From choosing a move in Go to coordinating signals across 62 simulated intersections.
-- **[Video generation and 3D reconstruction](https://skywalkerhm.github.io/Fold-X/en/#video-generation)** · 11–12　Check continuity across shots, estimate depth in a photo and explore a reconstructed 3D object.
+- **[Financial review](https://infiniteera-ai.github.io/Fold-X/en/#finance-review) · [Hotel inspection](https://infiniteera-ai.github.io/Fold-X/en/#hotel-inspection)** · 01–02　Find calculations that need correction and room amenities that need moving or replacing.
+- **[Visual search and inspection](https://infiniteera-ai.github.io/Fold-X/en/#03-visual)** · 03–06　Find a scene by description or example, interpret details and spot hairs on bedding.
+- **[Decisions and coordination](https://infiniteera-ai.github.io/Fold-X/en/#07-go)** · 07–10　From choosing a move in Go to coordinating signals across 62 simulated intersections.
+- **[Video generation and 3D reconstruction](https://infiniteera-ai.github.io/Fold-X/en/#video-generation)** · 11–12　Check continuity across shots, estimate depth in a photo and explore a reconstructed 3D object.
 
-[Open the interactive showcase](https://skywalkerhm.github.io/Fold-X/en/) · [API guide](docs/api.md)
+[Open the interactive showcase](https://infiniteera-ai.github.io/Fold-X/en/) · [API guide](docs/api.md)
 
 ## Fold-X and other models across six benchmarks
 
@@ -74,7 +74,7 @@ Fold-X Max served only as a reviewer. It checked figures, formulas and conclusio
 >
 > If a check fails, send the original prompt, DeepSeek Flash’s answer, the failed check and its evidence back to DeepSeek Flash. Ask it to correct only the affected data and calculations, preserving the parts that passed review and remain valid.
 
-[Read the review prompt](https://skywalkerhm.github.io/Fold-X/en/cases/01-finance-review.html#prompt)
+[Read the review prompt](https://infiniteera-ai.github.io/Fold-X/en/cases/01-finance-review.html#prompt)
 
 The five public Finance Last Exam scenarios each have a brief and a detailed prompt. We scored all ten tasks independently under the same internal rules. Failing a mandatory check gave that submission a zero. **The mean score across ten tasks rose from 28.75 to 87.50, a gain of 58.75 points.**
 
@@ -92,36 +92,36 @@ Each PDF answers one version of one scenario. Brief and detailed refer to the or
 
 | Version | Prompt and files | Submission |
 |---|---|---|
-| Brief | [Prompt](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/cn-redemption-shock-short/instruction.md) · [Source files](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/cn-redemption-shock-short/environment/workspace) | [Brief answer PDF · 3 pp.](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/redemption-short.pdf) |
-| Detailed | [Prompt](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/cn-redemption-shock-long/instruction.md) · [Source files](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/cn-redemption-shock-long/environment/workspace) | [Detailed answer PDF · 3 pp.](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/redemption-long.pdf) |
+| Brief | [Prompt](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/cn-redemption-shock-short/instruction.md) · [Source files](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/cn-redemption-shock-short/environment/workspace) | [Brief answer PDF · 3 pp.](https://infiniteera-ai.github.io/Fold-X/assets/cases/finance-review/redemption-short.pdf) |
+| Detailed | [Prompt](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/cn-redemption-shock-long/instruction.md) · [Source files](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/cn-redemption-shock-long/environment/workspace) | [Detailed answer PDF · 3 pp.](https://infiniteera-ai.github.io/Fold-X/assets/cases/finance-review/redemption-long.pdf) |
 
 **Meta pre-earnings analysis**
 
 | Version | Prompt and files | Submission |
 |---|---|---|
-| Brief | [Prompt](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/us-megacap-earnings-short/instruction.md) · [Source files](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/us-megacap-earnings-short/environment/workspace) | [Brief answer PDF · 9 pp.](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/meta-short.pdf) |
-| Detailed | [Prompt](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/us-megacap-earnings-long/instruction.md) · [Source files](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/us-megacap-earnings-long/environment/workspace) | [Detailed answer PDF · 7 pp.](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/meta-long.pdf) |
+| Brief | [Prompt](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/us-megacap-earnings-short/instruction.md) · [Source files](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/us-megacap-earnings-short/environment/workspace) | [Brief answer PDF · 9 pp.](https://infiniteera-ai.github.io/Fold-X/assets/cases/finance-review/meta-short.pdf) |
+| Detailed | [Prompt](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/us-megacap-earnings-long/instruction.md) · [Source files](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/us-megacap-earnings-long/environment/workspace) | [Detailed answer PDF · 7 pp.](https://infiniteera-ai.github.io/Fold-X/assets/cases/finance-review/meta-long.pdf) |
 
 **Samsonite consumer survey in China**
 
 | Version | Prompt and files | Submission |
 |---|---|---|
-| Brief | [Prompt](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/samsonite-china-survey-short/instruction.md) · [Source files](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/samsonite-china-survey-short/environment/workspace) | [Brief answer PDF · 22 pp.](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/samsonite-short.pdf) |
-| Detailed | [Prompt](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/samsonite-china-survey-long/instruction.md) · [Source files](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/samsonite-china-survey-long/environment/workspace) | [Detailed answer PDF · 19 pp.](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/samsonite-long.pdf) |
+| Brief | [Prompt](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/samsonite-china-survey-short/instruction.md) · [Source files](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/samsonite-china-survey-short/environment/workspace) | [Brief answer PDF · 22 pp.](https://infiniteera-ai.github.io/Fold-X/assets/cases/finance-review/samsonite-short.pdf) |
+| Detailed | [Prompt](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/samsonite-china-survey-long/instruction.md) · [Source files](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/samsonite-china-survey-long/environment/workspace) | [Detailed answer PDF · 19 pp.](https://infiniteera-ai.github.io/Fold-X/assets/cases/finance-review/samsonite-long.pdf) |
 
 **Kweichow Moutai financial model and valuation**
 
 | Version | Prompt and files | Submission |
 |---|---|---|
-| Brief | [Prompt 1](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/maotai-valuation-short/steps/q1/instruction.md) · [Prompt 2](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/maotai-valuation-short/steps/q2/instruction.md) · [Source files](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/maotai-valuation-short/environment/%E8%8C%85%E5%8F%B0_%E4%BB%BB%E5%8A%A1%E7%8E%AF%E5%A2%83) | [Brief answer PDF · 39 pp.](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/maotai-short.pdf) |
-| Detailed | [Prompt 1](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/maotai-valuation-long/steps/q1/instruction.md) · [Prompt 2](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/maotai-valuation-long/steps/q2/instruction.md) · [Source files](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/maotai-valuation-long/environment/%E8%8C%85%E5%8F%B0_%E4%BB%BB%E5%8A%A1%E7%8E%AF%E5%A2%83) | [Detailed answer PDF · 39 pp.](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/maotai-long.pdf) |
+| Brief | [Prompt 1](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/maotai-valuation-short/steps/q1/instruction.md) · [Prompt 2](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/maotai-valuation-short/steps/q2/instruction.md) · [Source files](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/maotai-valuation-short/environment/%E8%8C%85%E5%8F%B0_%E4%BB%BB%E5%8A%A1%E7%8E%AF%E5%A2%83) | [Brief answer PDF · 39 pp.](https://infiniteera-ai.github.io/Fold-X/assets/cases/finance-review/maotai-short.pdf) |
+| Detailed | [Prompt 1](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/maotai-valuation-long/steps/q1/instruction.md) · [Prompt 2](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/maotai-valuation-long/steps/q2/instruction.md) · [Source files](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/maotai-valuation-long/environment/%E8%8C%85%E5%8F%B0_%E4%BB%BB%E5%8A%A1%E7%8E%AF%E5%A2%83) | [Detailed answer PDF · 39 pp.](https://infiniteera-ai.github.io/Fold-X/assets/cases/finance-review/maotai-long.pdf) |
 
 **Canadian commercial auto reserving and pricing**
 
 | Version | Prompt and files | Submission |
 |---|---|---|
-| Brief | [Prompt](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/canada-commercial-auto-actuarial-short/instruction.md) · [Source files](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/canada-commercial-auto-actuarial-short/environment/input) | [Brief answer PDF · 43 pp.](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/canada-short.pdf) |
-| Detailed | [Prompt](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/canada-commercial-auto-actuarial-long/instruction.md) · [Source files](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/canada-commercial-auto-actuarial-long/environment/input) | [Detailed answer PDF · 49 pp.](https://skywalkerhm.github.io/Fold-X/assets/cases/finance-review/canada-long.pdf) |
+| Brief | [Prompt](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/canada-commercial-auto-actuarial-short/instruction.md) · [Source files](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/canada-commercial-auto-actuarial-short/environment/input) | [Brief answer PDF · 43 pp.](https://infiniteera-ai.github.io/Fold-X/assets/cases/finance-review/canada-short.pdf) |
+| Detailed | [Prompt](https://github.com/MiniMax-AI/Finance-Last-Exam/blob/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/canada-commercial-auto-actuarial-long/instruction.md) · [Source files](https://github.com/MiniMax-AI/Finance-Last-Exam/tree/8603c78e8e80c74948a472279f85adf77fd9edde/public_tasks/canada-commercial-auto-actuarial-long/environment/input) | [Detailed answer PDF · 49 pp.](https://infiniteera-ai.github.io/Fold-X/assets/cases/finance-review/canada-long.pdf) |
 
 [See individual scores and review notes](cases/01-finance-review.md) · [Finance Last Exam](https://financelastexam.ai/)
 
@@ -150,7 +150,7 @@ With the check limited to bedding, Fold-X flagged possible hair at two timestamp
 
 [Case 06 · Fine-detail inspection](cases/06-fine-detail.md) · Frames from a separate recording.
 
-[Explore room photos, prompts and bedding checks](https://skywalkerhm.github.io/Fold-X/en/cases/02-hotel-inspection.html) · [Case notes](cases/02-hotel-inspection.md)
+[Explore room photos, prompts and bedding checks](https://infiniteera-ai.github.io/Fold-X/en/cases/02-hotel-inspection.html) · [Case notes](cases/02-hotel-inspection.md)
 
 **Related capabilities**　[03 · Visual search by description](cases/03-visual.md) · [04 · Visual search by example](cases/04-image-search.md) · [05 · Interpreting visual details](cases/05-art.md) · [06 · Fine-detail inspection](cases/06-fine-detail.md)
 
@@ -160,7 +160,7 @@ Describe what you want to find. Flash checks sampled frames for a match. In the 
 
 [![Natural-language visual search](../assets/cases/visual/monitor-results.jpg)](cases/03-visual.md)
 
-[Video and key frames](cases/03-visual.md) · [Open player](https://skywalkerhm.github.io/Fold-X/en/cases/03-visual.html)
+[Video and key frames](cases/03-visual.md) · [Open player](https://infiniteera-ai.github.io/Fold-X/en/cases/03-visual.html)
 
 [← 02 · Related application · Hotel room inspection](cases/02-hotel-inspection.md)
 
@@ -170,7 +170,7 @@ A reference image provides the visual target. The application compares it with a
 
 [![Reference-image search](../assets/cases/image-search/processing-speed.jpg)](../assets/cases/image-search/fold-x-image-search.mp4)
 
-[Video and key frames](cases/04-image-search.md) · [Open player](https://skywalkerhm.github.io/Fold-X/en/cases/04-image-search.html)
+[Video and key frames](cases/04-image-search.md) · [Open player](https://infiniteera-ai.github.io/Fold-X/en/cases/04-image-search.html)
 
 [← 02 · Related application · Hotel room inspection](cases/02-hotel-inspection.md)
 
@@ -180,7 +180,7 @@ The art demo explores how lines, color, composition, and spatial relationships s
 
 [![Art appreciation and antique observation](../assets/cases/art/interpretation.jpg)](cases/05-art.md)
 
-[Video and key frames](cases/05-art.md) · [Open player](https://skywalkerhm.github.io/Fold-X/en/cases/05-art.html)
+[Video and key frames](cases/05-art.md) · [Open player](https://infiniteera-ai.github.io/Fold-X/en/cases/05-art.html)
 
 [← 02 · Related application · Hotel room inspection](cases/02-hotel-inspection.md)
 
@@ -192,7 +192,7 @@ Turn details that require frame-by-frame searching into candidate locations for 
 
 [![Fine-detail visual quality inspection](../assets/cases/fine-detail/candidates.jpg)](../assets/cases/fine-detail/fold-x-fine-detail.mp4)
 
-[Video, key frames, and application scope](cases/06-fine-detail.md) · [Open player](https://skywalkerhm.github.io/Fold-X/en/cases/06-fine-detail.html)
+[Video, key frames, and application scope](cases/06-fine-detail.md) · [Open player](https://infiniteera-ai.github.io/Fold-X/en/cases/06-fine-detail.html)
 
 [← 02 · Related application · Hotel room inspection](cases/02-hotel-inspection.md)
 
@@ -202,7 +202,7 @@ Fold-X Flash plays White against DeepSeek on a 19×19 Go board. The game shows a
 
 [![Go](../assets/cases/go/result.jpg)](../assets/cases/go/fold-x-go-5x.mp4)
 
-[Video and key frames](cases/07-go.md) · [Open player](https://skywalkerhm.github.io/Fold-X/en/cases/07-go.html)
+[Video and key frames](cases/07-go.md) · [Open player](https://infiniteera-ai.github.io/Fold-X/en/cases/07-go.html)
 
 ### 08 · Fast, accurate decisions — Super Mario
 
@@ -210,7 +210,7 @@ With enemies moving, terrain changing, and limited time to act, Fold-X repeatedl
 
 [![Super Mario](../assets/cases/mario/jump.jpg)](../assets/cases/mario/fold-x-mario-5x.mp4)
 
-[Video and key frames](cases/08-mario.md) · [Open player](https://skywalkerhm.github.io/Fold-X/en/cases/08-mario.html)
+[Video and key frames](cases/08-mario.md) · [Open player](https://infiniteera-ai.github.io/Fold-X/en/cases/08-mario.html)
 
 ### 09 · Decisions in a changing environment — Robot delivery and following
 
@@ -221,13 +221,13 @@ In a simulated city, Fold-X adapts to changes in weather, traffic, and pedestria
 
 [![Robot courier](../assets/cases/robot/returned.jpg)](../assets/cases/robot/foldx_three_orders_return_dynamic_20261117_v3_5x.mp4)
 
-[Video and key frames](cases/09-robot.md) · [Open player](https://skywalkerhm.github.io/Fold-X/en/cases/09-robot.html)
+[Video and key frames](cases/09-robot.md) · [Open player](https://infiniteera-ai.github.io/Fold-X/en/cases/09-robot.html)
 
 **Follow a target. Adapt along the way. Complete the delivery.**
 
 In an Unreal Engine city simulation, Fold-X supports identifying and following a designated guide, maintaining task continuity when the target is temporarily occluded, and choosing whether to continue, slow down, or wait and observe until delivery is complete.
 
-[Watch all scenarios and review results →](https://skywalkerhm.github.io/Fold-X/en/cases/09-robot.html#follow-delivery)
+[Watch all scenarios and review results →](https://infiniteera-ai.github.io/Fold-X/en/cases/09-robot.html#follow-delivery)
 
 ### 10 · Coordinated decisions — Traffic signals
 
@@ -235,7 +235,7 @@ Fold-X participates in signal decisions across 62 intersections as simulated tra
 
 [![Traffic signal coordination](../assets/cases/traffic/overview.jpg)](../assets/cases/traffic/fold-x-traffic-62.mp4)
 
-[Video and key frames](cases/10-traffic.md) · [Open player](https://skywalkerhm.github.io/Fold-X/en/cases/10-traffic.html)
+[Video and key frames](cases/10-traffic.md) · [Open player](https://infiniteera-ai.github.io/Fold-X/en/cases/10-traffic.html)
 
 ### 11 · Video generation and cross-shot consistency
 
@@ -243,7 +243,7 @@ A 50-second science-fiction sample illustrates an exploration of one-click video
 
 ![One-click video generation · Silent Payload](../assets/cases/video-generation/ship.png)
 
-[One-click video generation · Silent Payload](cases/11-video-generation.md) · [Video](https://skywalkerhm.github.io/Fold-X/en/cases/11-video-generation.html)
+[One-click video generation · Silent Payload](cases/11-video-generation.md) · [Video](https://infiniteera-ai.github.io/Fold-X/en/cases/11-video-generation.html)
 
 ### 12 · Depth estimation and 3D reconstruction
 
@@ -252,7 +252,7 @@ Estimate depth from a kitchen photo, or turn a short video taken around a stack 
 ![Reconstructed 3D surface of the blocks, shown at relative scale.](../assets/cases/depth-workbench/blocks-surface.jpg)
 
 
-[Case details](cases/12-depth-workbench.md) · [View online case](https://skywalkerhm.github.io/Fold-X/en/cases/12-depth-workbench.html)
+[Case details](cases/12-depth-workbench.md) · [View online case](https://infiniteera-ai.github.io/Fold-X/en/cases/12-depth-workbench.html)
 
 ## Using the API
 

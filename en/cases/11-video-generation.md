@@ -8,7 +8,7 @@ A 50-second science-fiction sample illustrates an exploration of one-click video
 
 The user reports one-click generation from long prompts and improvements in facial stability, scene continuity and color consistency.
 
-[Watch / 观看样片](https://skywalkerhm.github.io/Fold-X/en/cases/11-video-generation.html)
+[Watch / 观看样片](https://infiniteera-ai.github.io/Fold-X/en/cases/11-video-generation.html)
 
 Potential applications include concept films, storyboard previews and creative prototyping. This extends the showcase from understanding visual content to generating a sequence of scenes.
 

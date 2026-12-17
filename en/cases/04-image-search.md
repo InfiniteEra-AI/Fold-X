@@ -45,6 +45,6 @@ This is a demonstration of a partial scan, not evidence of full-search duration,
 
 ![Candidates and their timestamps](../../assets/cases/image-search/candidates.jpg)
 
-[Open case player](https://skywalkerhm.github.io/Fold-X/en/cases/04-image-search.html) · [Explore all cases](https://skywalkerhm.github.io/Fold-X/en/index.html#cases) · [GitHub overview](../README.md)
+[Open case player](https://infiniteera-ai.github.io/Fold-X/en/cases/04-image-search.html) · [Explore all cases](https://infiniteera-ai.github.io/Fold-X/en/index.html#cases) · [GitHub overview](../README.md)
 
 [Related application · 02 Hotel inspection](02-hotel-inspection.md)

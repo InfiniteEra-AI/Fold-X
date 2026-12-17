@@ -43,6 +43,6 @@
 
 ![候选与时间位置](../assets/cases/image-search/candidates.jpg)
 
-[打开案例播放器](https://skywalkerhm.github.io/Fold-X/cases/04-image-search.html) · [浏览全部案例](https://skywalkerhm.github.io/Fold-X/index.html#cases) · [返回 GitHub 首页](../README.md)
+[打开案例播放器](https://infiniteera-ai.github.io/Fold-X/cases/04-image-search.html) · [浏览全部案例](https://infiniteera-ai.github.io/Fold-X/index.html#cases) · [返回 GitHub 首页](../README.md)
 
 [关联应用 · 02 酒店查房](02-hotel-inspection.md)

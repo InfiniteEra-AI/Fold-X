@@ -14,7 +14,7 @@ The progression moves from understanding a scene to checking its quality: use sm
 
 [![Fine-detail visual quality inspection](../../assets/cases/fine-detail/candidates.jpg)](../../assets/cases/fine-detail/fold-x-fine-detail.mp4)
 
-[Open player · approx. 46 seconds](https://skywalkerhm.github.io/Fold-X/en/cases/06-fine-detail.html)
+[Open player · approx. 46 seconds](https://infiniteera-ai.github.io/Fold-X/en/cases/06-fine-detail.html)
 
 ## Where this can help
 
@@ -48,6 +48,6 @@ This is a functional demo, without validated production-site miss rates, false-p
 
 ![Enlarge low-contrast details for review](../../assets/cases/fine-detail/detail.jpg)
 
-[All capabilities](https://skywalkerhm.github.io/Fold-X/en/#cases)
+[All capabilities](https://infiniteera-ai.github.io/Fold-X/en/#cases)
 
 [Related application · 02 Hotel inspection](02-hotel-inspection.md)
